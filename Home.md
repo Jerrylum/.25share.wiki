@@ -1,4 +1,4 @@
-### Step and install the project
+### Setup and install the project
 
 #### The server
 
