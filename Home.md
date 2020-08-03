@@ -17,7 +17,7 @@ Then, clone the project
 $ git clone https://github.com/Jerrylum/.25share.git
 ```
 
-After that, copy the python script /bin directory
+After that, copy the python script to /bin directory
 ```
 $ cd ./.25share
 # cp ./.25share /bin
