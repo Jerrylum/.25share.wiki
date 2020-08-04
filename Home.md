@@ -3,7 +3,7 @@
 #### The server
 
 
-First, install the dependency
+First, install the dependencies
 ```
 # apt update
 # apt install xdotool
@@ -31,7 +31,7 @@ First, clone the project
 $ git clone https://github.com/Jerrylum/.25share-android.git
 ```
 
-Then, open Android Studio and build it.
+Then, open Android Studio and build the project.
 
 
 Have fun!
